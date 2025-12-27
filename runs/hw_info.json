@@ -1,0 +1,7 @@
+{
+  "pytorch": "2.9.1+cu128",
+  "cuda_available": true,
+  "cuda_version": "12.8",
+  "cudnn": 91002,
+  "gpu_name": "NVIDIA H100 80GB HBM3 MIG 3g.40gb"
+}

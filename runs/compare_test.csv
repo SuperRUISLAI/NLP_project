@@ -1,0 +1,3 @@
+family,run_name,bleu_greedy,bleu_beam,bleu_len_0_20,bleu_len_21_40,bleu_len_41_1000,infer_greedy_ms,infer_greedy_sps,infer_beam5_ms,infer_beam5_sps
+RNN,RNN_gru_dot_tf1.0,3.859,4.242,3.81,4.788,3.186,13.967,71.598,87.52,11.426
+Transformer,TR_relative_RMSNorm_Base_bs64_lr0.0005,3.727,3.38,3.006,3.631,3.098,186.623,5.358,916.479,1.091
